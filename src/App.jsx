@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from "react";
 import logo from "./assets/logo.png";
+import profile from "./assets/profile.jpeg";
 
 import {
   Phone,
@@ -139,7 +140,7 @@ const App = () => {
           {/* HERO IMAGE: Increased size significantly */}
           <div className="relative h-96 lg:h-[450px] overflow-hidden group">
             <img
-              src="src/assets/profile.jpeg"
+              src={profile}
               alt="Caroline Mugwe"
               className="w-full h-full object-cover object-top transition-transform duration-1000 group-hover:scale-105"
             />
